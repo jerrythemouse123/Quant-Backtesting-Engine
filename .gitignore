@@ -1,0 +1,14 @@
+# 忽略 Mac 系统文件
+.DS_Store
+
+# 忽略 Python 缓存和虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# 忽略本地下载的数据文件和数据库 (数据应该让使用者自己用代码去拉取)
+*.csv
+*.db
+*.sqlite3
